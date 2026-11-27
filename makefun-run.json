@@ -1,0 +1,34 @@
+{
+  "context": [
+    {
+      "bytes": 1889,
+      "kind": "session",
+      "name": "handed-over-session.json",
+      "role": "transcript",
+      "sha256": "b7874afd327353f752c87c7f2c8e43c0d36e05a41cff434d922d58f425a58b3d"
+    }
+  ],
+  "declared": {
+    "harness": "muse",
+    "harness_version": "unrecorded",
+    "model": "muse-spark-1.3",
+    "notes": "Handed-over session: hosted cloud browser agent keeps no session record on disk and no bundle flag fetches it. Entry repo https://github.com/piratedyan-02/makefun-turkey-escape-game commit be0f134752d8d7f0a338ee3cbe31cb70702ba5a7",
+    "provider": "meta",
+    "reasoning_effort": "default"
+  },
+  "format": "makefun-run/1",
+  "instructions": {
+    "status": "none",
+    "why": null
+  },
+  "mcp_servers": [],
+  "prompt": {
+    "origin": "user",
+    "text": "Build the next make.fun entries automatically. turkey-run-game-01 \u2014 Make the best turkey escape game, $250, closes 2026-11-29 02:00 UTC. Same game skeleton as the flight game.",
+    "via": null
+  },
+  "system_prompt": {
+    "status": "included",
+    "why": null
+  }
+}
