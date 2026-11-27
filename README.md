@@ -1,3 +1,7 @@
+[![make.fun](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01)
+[![Rank](https://make.fun/badge/turkey-run-game-01/piratedyan-02/makefun-turkey-escape-game/rank.svg)](https://make.fun/bounty/turkey-run-game-01)
+[![Reward](https://make.fun/badge/turkey-run-game-01/piratedyan-02/makefun-turkey-escape-game/reward.svg)](https://make.fun/bounty/turkey-run-game-01)
+
 # Gobble Run: Escape Maple Hollow Farm
 
 Entry for the make.fun bounty **"Make the best turkey escape game"**
